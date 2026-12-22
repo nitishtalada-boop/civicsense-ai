@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+data/civicsense.db
+data/civicsense.db-*
+data/uploads/*
+!data/uploads/.gitkeep
+tests/
+*.log

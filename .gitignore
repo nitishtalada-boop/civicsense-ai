@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+
+# Node / Vite
+node_modules/
+frontend/dist/
+frontend/.vercel/
+
+# Env secrets
+.env
+.env.local
+.env.*.local
+frontend/.env
+backend/.env
+
+# Local runtime DB & uploads
+backend/data/civicsense.db
+backend/data/civicsense.db-*
+backend/data/uploads/*
+!backend/data/uploads/.gitkeep
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

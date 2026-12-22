@@ -1,0 +1,13 @@
+# Exclude Python backend and non-frontend files from Vercel builds
+# (Deploy backend/ separately to Hugging Face Spaces using backend/Dockerfile)
+backend/
+requirements.txt
+documentation/
+start_backend.bat
+start_frontend.bat
+start_civicsense.ps1
+*.db
+*.db-*
+*.py
+__pycache__/
+.pytest_cache/
